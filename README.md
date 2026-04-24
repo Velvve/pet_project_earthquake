@@ -1,1 +1,3 @@
-# pet_project_earthquake
+bash python -m venv venv 
+source venv/Scripts/activate
+python.exe -m pip install --upgrade pip
